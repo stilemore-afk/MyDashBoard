@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dashboard-v5 ';
+const CACHE_NAME = 'dashboard-v6';
 const ASSETS = [
   'index.html',
   'manifest.json',
@@ -10,7 +10,8 @@ self.addEventListener('install', (e) => {
   e.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
       return cache.addAll(ASSETS);
-    }).then(() => self.skipWaiting())\n  );
+    }).then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (e) => {
